@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free retirement, budgeting, debt payoff and investment planning calculators. No account required.">
+  <meta name="theme-color" content="#102a43">
+  <title>All For You WMS | Financial Planning Tools</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="All For You WMS home"><span class="brand-mark">AF</span><span>All For You <b>WMS</b></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#tools">Financial tools</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="nav-cta" href="#tools">Explore calculators <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> SIMPLE TOOLS. CLEARER FINANCIAL DECISIONS.</div>
+          <h1>Make a plan for the <em>life you want.</em></h1>
+          <p>Explore your savings, understand your budget and plan your investment goals with practical calculators that are free to use.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#tools">Start planning <span>→</span></a>
+            <a class="text-link" href="#how-it-works">See how it works <span>↓</span></a>
+          </div>
+          <div class="hero-note"><span class="check">✓</span> No sign-up. No account. Just useful calculations.</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a financial growth chart">
+          <div class="art-card art-card-main">
+            <div class="art-top"><span>YOUR FINANCIAL FUTURE</span><span class="art-dots">•••</span></div>
+            <div class="art-value">$248,560<span> projected value</span></div>
+            <div class="art-change">↗ Illustrative growth over time</div>
+            <svg viewBox="0 0 440 170" role="img" aria-label="Illustrative rising investment line chart">
+              <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#66d6b0" stop-opacity=".35"/><stop offset="1" stop-color="#66d6b0" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 145 C40 137 52 128 82 132 S125 110 153 116 S200 91 225 100 S267 73 296 83 S344 48 370 58 S410 20 440 12 L440 170 L0 170Z" fill="url(#area)"/>
+              <path d="M0 145 C40 137 52 128 82 132 S125 110 153 116 S200 91 225 100 S267 73 296 83 S344 48 370 58 S410 20 440 12" fill="none" stroke="#66d6b0" stroke-width="4" stroke-linecap="round"/>
+              <path d="M0 55H440 M0 110H440" stroke="#d9e7e8" stroke-dasharray="4 7" opacity=".7"/>
+            </svg>
+            <div class="art-axis"><span>START</span><span>OVER TIME</span><span>GOAL</span></div>
+          </div>
+          <div class="floating-card floating-one"><span class="float-icon">↗</span><div><b>Plan with clarity</b><small>One step at a time</small></div></div>
+          <div class="floating-card floating-two"><span class="float-icon gold">$</span><div><b>Build good habits</b><small>Small steps add up</small></div></div>
+          <div class="art-orbit"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-inner"><span>BUILT FOR EVERYDAY DECISIONS</span><b>Retirement planning</b><i></i><b>Budget clarity</b><i></i><b>Investment goals</b><i></i><b>Free to use</b></div>
+    </section>
+
+    <section class="tools-section section" id="tools">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow dark-eyebrow">YOUR FINANCIAL TOOLKIT</div><h2>Where would you like to start?</h2></div>
+          <p>Choose a calculator, enter a few details and get an estimate instantly. You can adjust your numbers as often as you like.</p>
+        </div>
+        <div class="tool-tabs" role="tablist" aria-label="Financial calculators">
+          <button class="tool-tab active" role="tab" aria-selected="true" data-target="retirement"><span>01</span> Retirement & savings</button>
+          <button class="tool-tab" role="tab" aria-selected="false" data-target="budget"><span>02</span> Budget & debt payoff</button>
+          <button class="tool-tab" role="tab" aria-selected="false" data-target="investment"><span>03</span> Investment & goals</button>
+        </div>
+
+        <section class="calculator-panel active" id="retirement" role="tabpanel">
+          <div class="calc-intro"><div class="calc-icon">⌂</div><div><h3>Retirement & savings calculator</h3><p>Estimate how your current savings and regular contributions may grow by your planned retirement age.</p></div></div>
+          <div class="calc-layout">
+            <form class="calc-form" id="retirementForm">
+              <div class="field-grid">
+                <label>Current age <span class="field-unit">years</span><input id="currentAge" type="number" min="1" max="100" value="30" required></label>
+                <label>Retirement age <span class="field-unit">years</span><input id="retirementAge" type="number" min="2" max="110" value="65" required></label>
+                <label>Current savings <span class="field-unit">₹ / $ / currency</span><input id="currentSavings" type="number" min="0" step="any" value="50000" required></label>
+                <label>Monthly contribution <span class="field-unit">per month</span><input id="retirementMonthly" type="number" min="0" step="any" value="5000" required></label>
+                <label>Expected annual return <span class="field-unit">%</span><input id="retirementRate" type="number" min="0" max="100" step=".1" value="6" required></label>
+                <label>Currency symbol<select id="retirementCurrency"><option value="₹">₹ INR</option><option value="$">$ USD</option><option value="€">€ EUR</option><option value="£">£ GBP</option></select></label>
+              </div>
+              <button class="button button-primary calculate-button" type="submit">Calculate my savings <span>→</span></button>
+              <p class="form-hint">Use your own expected return assumption. Actual returns will vary.</p>
+            </form>
+            <div class="result-card" id="retirementResult" aria-live="polite">
+              <div class="result-label">YOUR ESTIMATED RETIREMENT SAVINGS</div><div class="result-number" id="retirementTotal">₹ 0</div>
+              <p class="result-sub" id="retirementSummary">Your projection will appear here.</p>
+              <div class="result-breakdown"><div><span>Starting savings</span><b id="retirementStarting">₹ 0</b></div><div><span>Your contributions</span><b id="retirementContributions">₹ 0</b></div><div><span>Estimated growth</span><b id="retirementGrowth">₹ 0</b></div></div>
+              <div class="bar-label"><span>Contribution vs. growth</span><span id="retirementYears">35 years</span></div><div class="stacked-bar"><span id="retirementContributionBar"></span><span id="retirementGrowthBar"></span></div>
+              <div class="legend"><span><i class="legend-contrib"></i> Contributions</span><span><i class="legend-growth"></i> Growth</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="calculator-panel" id="budget" role="tabpanel" hidden>
+          <div class="calc-intro"><div class="calc-icon">▤</div><div><h3>Budget & debt payoff planner</h3><p>See what remains after monthly expenses and estimate how long it could take to repay a debt.</p></div></div>
+          <div class="calc-layout">
+            <form class="calc-form" id="budgetForm">
+              <div class="field-grid">
+                <label>Monthly take-home income <span class="field-unit">per month</span><input id="income" type="number" min="0" step="any" value="60000" required></label>
+                <label>Housing & utilities <span class="field-unit">per month</span><input id="housing" type="number" min="0" step="any" value="18000" required></label>
+                <label>Food & transport <span class="field-unit">per month</span><input id="living" type="number" min="0" step="any" value="12000" required></label>
+                <label>Other expenses <span class="field-unit">per month</span><input id="otherExpenses" type="number" min="0" step="any" value="5000" required></label>
+                <label>Total debt balance <span class="field-unit">outstanding</span><input id="debtBalance" type="number" min="0" step="any" value="100000" required></label>
+                <label>Debt interest rate <span class="field-unit">annual %</span><input id="debtRate" type="number" min="0" max="100" step=".1" value="12" required></label>
+                <label>Monthly debt payment <span class="field-unit">per month</span><input id="debtPayment" type="number" min="0" step="any" value="5000" required></label>
+                <label>Currency symbol<select id="budgetCurrency"><option value="₹">₹ INR</option><option value="$">$ USD</option><option value="€">€ EUR</option><option value="£">£ GBP</option></select></label>
+              </div>
+              <button class="button button-primary calculate-button" type="submit">Plan my budget <span>→</span></button>
+              <p class="form-hint">Debt estimate assumes a fixed monthly payment and monthly interest accrual.</p>
+            </form>
+            <div class="result-card" aria-live="polite">
+              <div class="result-label">YOUR MONTHLY MONEY LEFT</div><div class="result-number" id="budgetRemaining">₹ 0</div>
+              <p class="result-sub" id="budgetSummary">Your budget breakdown will appear here.</p>
+              <div class="budget-meter"><div class="meter-track"><span id="budgetMeterFill"></span></div><div class="meter-caption"><span>Expenses + debt payment</span><b id="budgetPercent">0% of income</b></div></div>
+              <div class="result-breakdown"><div><span>Monthly expenses</span><b id="budgetExpenses">₹ 0</b></div><div><span>Debt payment</span><b id="budgetDebtPay">₹ 0</b></div><div><span>Debt-free estimate</span><b id="debtFreeTime">—</b></div><div><span>Estimated interest</span><b id="debtInterest">—</b></div></div>
+              <p class="result-callout" id="debtCallout">Enter your details to see your debt payoff estimate.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="calculator-panel" id="investment" role="tabpanel" hidden>
+          <div class="calc-intro"><div class="calc-icon">↗</div><div><h3>Investment growth & goal planner</h3><p>Explore the potential future value of an initial investment plus regular monthly contributions.</p></div></div>
+          <div class="calc-layout">
+            <form class="calc-form" id="investmentForm">
+              <div class="field-grid">
+                <label>Initial investment <span class="field-unit">one-time</span><input id="initialInvestment" type="number" min="0" step="any" value="25000" required></label>
+                <label>Monthly investment <span class="field-unit">per month</span><input id="monthlyInvestment" type="number" min="0" step="any" value="3000" required></label>
+                <label>Expected annual return <span class="field-unit">%</span><input id="investmentRate" type="number" min="0" max="100" step=".1" value="8" required></label>
+                <label>Investment period <span class="field-unit">years</span><input id="investmentYears" type="number" min="1" max="80" value="15" required></label>
+                <label>Target amount <span class="field-unit">your goal</span><input id="investmentGoal" type="number" min="0" step="any" value="1000000" required></label>
+                <label>Currency symbol<select id="investmentCurrency"><option value="₹">₹ INR</option><option value="$">$ USD</option><option value="€">€ EUR</option><option value="£">£ GBP</option></select></label>
+              </div>
+              <button class="button button-primary calculate-button" type="submit">Calculate investment growth <span>→</span></button>
+              <p class="form-hint">This is a hypothetical projection, not a promise or recommendation.</p>
+            </form>
+            <div class="result-card" aria-live="polite">
+              <div class="result-label">ESTIMATED FUTURE VALUE</div><div class="result-number" id="investmentTotal">₹ 0</div>
+              <p class="result-sub" id="investmentSummary">Your investment projection will appear here.</p>
+              <div class="goal-status" id="goalStatus"><span>◎</span><b>Enter your goal to see your projection</b></div>
+              <div class="goal-track"><span id="goalTrackFill"></span></div>
+              <div class="bar-label"><span>Progress toward your goal</span><b id="goalPercent">0%</b></div>
+              <div class="result-breakdown"><div><span>Total invested</span><b id="investmentPaid">₹ 0</b></div><div><span>Estimated growth</span><b id="investmentGrowth">₹ 0</b></div><div><span>Your target</span><b id="investmentTarget">₹ 0</b></div></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="how-section section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading centered"><div><div class="eyebrow dark-eyebrow">A SIMPLE WAY TO GET STARTED</div><h2>Three steps to more clarity.</h2></div><p>There is no complicated setup. Start with the numbers you know and explore different scenarios.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><div class="step-icon">✎</div><h3>Enter your details</h3><p>Add the figures that matter to your situation, such as savings, income or investment plans.</p></article>
+          <article class="step-card"><span class="step-number">02</span><div class="step-icon">⌁</div><h3>Explore the results</h3><p>See clear estimates and understand how your inputs affect the projected outcome.</p></article>
+          <article class="step-card"><span class="step-number">03</span><div class="step-icon">◎</div><h3>Adjust your plan</h3><p>Change your numbers and compare scenarios to help inform your next steps.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="disclaimer-section" id="about"><div class="container disclaimer"><div class="disclaimer-icon">i</div><div><h3>A helpful starting point, not financial advice</h3><p>These calculators provide estimates for educational and planning purposes only. They use the assumptions you enter and do not account for every tax, fee, inflation effect, market condition or personal circumstance. Investment returns are not guaranteed. Consider speaking with a qualified financial professional before making important financial decisions.</p></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">AF</span><span>All For You <b>WMS</b></span></a><span>Practical tools for thoughtful financial planning.</span><a href="#tools">Back to calculators ↑</a></div><div class="container copyright">© <span id="year"></span> All For You WMS. All rights reserved.</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
